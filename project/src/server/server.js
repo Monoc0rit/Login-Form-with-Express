@@ -1,7 +1,7 @@
-require('dotenv').config();
-const express = require('express');
-const cors = require('cors');
-const bcrypt = require('bcrypt');
+import dotenv from 'dotenv';
+import express from 'express';
+import cors from 'cors';
+import bcrypt from 'bcrypt';
 
 const app = express();
 const PORT = process.env.PORT || 5000;
